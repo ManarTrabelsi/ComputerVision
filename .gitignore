@@ -40,4 +40,8 @@ Thumbs.db
 # Fichiers IDE
 .vscode/
 .idea/
-
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
